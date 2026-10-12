@@ -35,3 +35,7 @@ assets/公司品牌图/
 reports/portfolio-latest.md
 
 # 实盘记录/ 公开权重口径版；原始账本（含股数/金额）在 local/实盘记录-原始/（已被 /local/ 规则覆盖）
+
+# 原始申报文件/浏览器存档（大文件、可从公开源再获取）不入库；提取结果见各目录README
+reports/apple/苹果10-K-FY2025/aapl-20250927.html
+reports/apple/苹果10-K-FY2025/aapl-20250927_files/
