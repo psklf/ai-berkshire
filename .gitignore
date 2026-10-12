@@ -39,3 +39,6 @@ reports/portfolio-latest.md
 # 原始申报文件/浏览器存档（大文件、可从公开源再获取）不入库；提取结果见各目录README
 reports/apple/苹果10-K-FY2025/aapl-20250927.html
 reports/apple/苹果10-K-FY2025/aapl-20250927_files/
+
+# 懂车帝研究：涉及个人任职关系，只留本地（原目录已迁到 local/懂车帝/）
+/reports/懂车帝/
