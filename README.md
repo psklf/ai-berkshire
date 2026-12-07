@@ -4,6 +4,16 @@
 
 # AI Berkshire - AI 时代的价值投资研究框架
 
+<!-- BUFFETT-MEMORIAL:START 展示期：2026-12-02 至 2026-12-08；12 月 9 日删除本段 -->
+> **悼念沃伦·巴菲特**
+>
+> 感谢你用一生证明，理性、正直与长期主义能够穿越周期；感谢你留下的思想、文字与榜样。
+>
+> AI Berkshire 因你的理念而受益，谨致哀思与谢意。
+>
+> <sub>悼念周：2026年12月2日至12月8日</sub>
+<!-- BUFFETT-MEMORIAL:END -->
+
 > "Price is what you pay, value is what you get." — Warren Buffett
 >
 > 用 AI 重新定义投资研究的深度与效率。
@@ -20,7 +30,7 @@
 
 > 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
 >
-> 📊 全部 2296 份报告（含底稿）· 114 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-11-22。
+> 📊 全部 2315 份报告（含底稿）· 114 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-04。
 
 <!-- REPORTS-BANNER:END -->
 
@@ -235,6 +245,7 @@ AI Berkshire 确保：**同样的输入 → 结构一致、深度一致的输出
 | [`/dyp-ask`](skills/dyp-ask.md) | 段永平问答 | 以段永平的方式思考任何问题——商业、投资、人生 |
 | [`/financial-data`](skills/financial-data.md) | 财务数据获取与交叉验证规范 | 确保关键数据来自2个独立来源，误差>1%告警 |
 | [`/wechat-article`](skills/wechat-article.md) | 微信公众号文章 | 作者、编辑、读者三Agent协作，产出可发布文章 |
+| [`/eval-bench`](skills/eval-bench.md) | 自动化评测与模型打分 | 26 条 Rubric 去劣质检、双轨 Benchmark 跑分与双盲对比（详见 [evals/README.md](evals/README.md)） |
 
 ### 🔗 搭配 Claude Code 内置的 /deep-research
 
@@ -667,18 +678,18 @@ REM 可选：安装 Codex slash prompts
 
 <!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
 
-**📊 [全部研究索引 →](reports/README.md)** ｜ 2296 份报告 · 114 家公司 · 29 个专题 · 更新至 2026-11-22
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2315 份报告 · 114 家公司 · 29 个专题 · 更新至 2026-12-04
 
 最近更新：
 
 | 日期 | 报告 | 归属 |
 |------|------|------|
-| 2026-11-22 | [英伟达投资研究：利润在顶点，创始人离场，账本还没交](reports/英伟达/英伟达-research-20261122.md) | 英伟达 |
-| 2026-11-21 | [英伟达十年后最差情景：路径、利润与检验指标](reports/英伟达/英伟达十年最差情景-20261121.md) | 英伟达 |
-| 2026-11-21 | [MiniMax 十年后最差情景：资本链、单位经济、应用层三条链同时走坏](reports/MINIMAX/MiniMax十年最差情景-20261121.md) | MiniMax |
-| 2026-11-20 | [拼多多2026Q3财报精读：利润超预期来自降费，收入零增长才是核心问题](reports/拼多多/拼多多-earnings-2026Q3-精读-20261120.md) | 拼多多 |
-| 2026-11-20 | [MiniMax 投资研究：102.40 港元买入，十年后需要赚多少钱？](reports/MINIMAX/MiniMax研究报告-20261120.md) | MiniMax |
-| 2026-11-19 | [快手2026Q3财报精读：广告和电商同步收缩，利润几乎归零，自由现金流仍为负](reports/快手/快手-earnings-2026Q3.md) | 快手 |
+| 2026-12-04 | [腾讯十年后：注意力只多两成，算力开支决定自由现金流](reports/腾讯/腾讯十年后-注意力算力与入口-20261204.md) | 腾讯 |
+| 2026-12-04 | [MiniMax M4 之后：投资论文更新与内在价值重估](reports/MINIMAX/MiniMax-M4投资论文更新与内在价值重估-20261204.md) | MiniMax |
+| 2026-12-04 | [M4 的 27 个开源第一，和它不是第一的六个基准](reports/AI产业研究/公众号-MiniMax-M4技术报告解读-20261204.md) | AI产业研究 |
+| 2026-12-04 | [看懂 MiniMax M4：2.74 万亿参数、跑在国产芯片上的开源旗舰](reports/大模型技术/MiniMax-M4技术报告深度解读-20261204.md) | 大模型技术 |
+| 2026-12-03 | [智谱（Z.AI，02513.HK）投资研究报告](reports/智谱/智谱-research-20261203.md) | 智谱 |
+| 2026-12-03 | [MiniMax（稀宇科技，00100.HK）费雪寻找普通股15条原则深度分析](reports/MINIMAX/MiniMax-费雪15条原则深度分析-20261203.md) | MiniMax |
 
 <!-- REPORTS-INDEX:END -->
 
@@ -723,6 +734,13 @@ REM 可选：安装 Codex slash prompts
 | **精确计算器** | `calc` | 任意财务表达式精确计算，替代LLM心算 |
 
 **设计原则**：所有计算使用 Python `decimal.Decimal`（精确十进制），非 `float`（浮点近似）。`0.1 + 0.2 = 0.3` 在金融场景中不允许失败。
+
+### 自动化评测体系（`evals/`）
+
+用 [`/eval-bench`](skills/eval-bench.md) 或 `python3 evals/run_eval.py` 对任意研报与任意「模型 + Harness」组合打分：
+
+- **去劣优先 + 深度拉分**：L1 确定性红线 + L2 3 组并行大模型裁判（带原文引用核验防幻觉与跨家族多裁判面板），10 条 P0 红线一票封顶、10 条 P1 基础分（45 分）+ 6 条 S 级 0–5 锚定深度分（55 分），详情见 [评测体系说明](evals/README.md) 与 [评测体系深度报告](evals/EVAL_REPORT-20261206.md)
+- **双轨基准与榜单**：6 道去剧透防记忆污染闭卷陷阱题 + 4 道真实联网端到端实战题，超时与研报硬伤严格分列，支持位置互换双盲对比，实测记录见 [评测榜单](evals/LEADERBOARD.md)
 
 ---
 
